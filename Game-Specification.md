@@ -6,18 +6,29 @@
 ## User Skills
 * Use keyboard-based movement controls
 * Use the mouse to aim and shoot
-* Manage gear
 * Strategize
 
 ## Game Mechanics
 ### Movement
 Players will move their character with WASD and jump with spacebar. There will not be fall-damage.
 
-### Combat Controls
-Players will aim with the mouse and left-click to shoot. Players can switch between their character's multiple weapons with scroll-wheel or the number keys.
+### Classes
+Before a match, players will choose a class to play as. Each class has a different weapon progression. They can pick between three classes:
+* Gunner
+  1. Knife
+  2. Basic Assault Rifle
+  3. Assault Rifle
+* Support
+  1. Knife
+  2. Basic Shotgun
+  3. Shotgun
+* Tank
+  1. Knife
+  2. Pistol
+  3. Pistol & Shield
+
+### Gear
+At the beginning of the game, players will only have their classes' starting weapon and no armor. Armor, weapon upgrades, and ammo is scattered across the map. Walking on top of one of these will automatically pick them up. Armor will only be picked up if the player isn't wearing armor. Weapon upgrades will automatically be applied to the player's weapon. If the player already has their classes' maximum weapon, they will not pick up weapon upgrades.
 
 ### Combat
-When a bullet connects with a player, the player will take damage. The amount of damage is dependent on the weapon. Damage will be applied to the player's armor first, then the player's health. Once armor is depleted, it will be destroyed and vanish from the player's inventory. *undecided on knockback*.
-
-### Gear Management
-At the beginning of the game, players will have no gear. Players will be able to hold an *undecided number* of weapons. They will also be able to wear a single piece of armor. *Gear pickup system undecided*. Picking up armor will replace the player's current armor. Picking up a weapon will put it in the currently selected weapon slot, dropping the old weapon if a weapon is already in that slot.
+Players will aim with the mouse and left-click to shoot. When a bullet connects with a player, the player will take damage. The amount of damage is dependent on the weapon. If the player is wearing armor, the armor will negate all damage from a single bullet, then is destroyed.
