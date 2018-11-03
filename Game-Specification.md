@@ -70,9 +70,9 @@ Initially the game will be Windows-only. It will use the UrhoSharp engine. Andro
 As this game is a final project, it will not be marketed. All funding will be out-of-pocket and kept to a minimum.
 
 ## Demographics
-**Age:** 12+
-**Gender:** Everyone
-**Difficulty:** Casual to intermediate players
+**Age:** 12+  
+**Gender:** Everyone  
+**Difficulty:** Casual to intermediate players  
 
 ## Platforms & Monetization
 The game will initially only be on Windows. Possible Android support in the future. The game will not be monetized.
