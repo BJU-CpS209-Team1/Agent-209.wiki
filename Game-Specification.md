@@ -54,8 +54,22 @@ The difficulty level will affect multiple parts of the game. A higher difficulty
 * Enemies will be more accurate
 * Less gear will spawn
 
+## Cheat Mode
+Cheat mode will make the player invincible as well as increasing the amount of gear spawned.
+
 ## Losing
 The player will lose when they run out of health. The game will display their score and position on the highscore board. Once the player is finished on this screen, they will click a button to exit to the main menu.
+
+## Scoring
+**Enemy eliminated:** 100 points *(This includes when an enemy eliminates another enemy)*  
+**Enemy eliminated by player:** 100 points *(This is in addition to the previous elimination points above)*  
+**Weapon upgraded:** 20 points  
+**Armor equipped:** 10 points  
+
+## AI Players
+Computer controlled players will spawn randomly across the map. Their class will randomly be selected. They will collect upgrades and armor like the player. They will randomly roam the map looking for gear until they a player. Then they will begin chasing the player, shooting at them. Their accuracy is dependent on the difficulty level.
+
+The following more advanced AI may be implemented: If the player breaks line-of-sight with the enemy, they will go to the last place they saw the player and then continue to roam randomly until they find the player again.
 
 # Art Style
 This game is a 2D platformer. This means the world will be viewed from the side, not top-down. The map will be using artwork from [Kenney's Platformer Pack Redux](https://www.kenney.nl/assets/platformer-pack-redux). The players will be from [Craftpix's Special Forces Characters Pack](https://craftpix.net/product/2d-game-special-forces-character-sprites-sheets/).
