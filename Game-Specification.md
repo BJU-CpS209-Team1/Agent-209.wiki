@@ -61,8 +61,7 @@ Cheat mode will make the player invincible as well as increasing the amount of g
 The player will lose when they run out of health. The game will display their score and position on the highscore board. Once the player is finished on this screen, they will click a button to exit to the main menu.
 
 ## Scoring
-**Enemy eliminated:** 100 points *(This includes when an enemy eliminates another enemy)*  
-**Enemy eliminated by player:** 100 points *(This is in addition to the previous elimination points above)*  
+**Enemy eliminated by player:** 100 points 
 **Weapon upgraded:** 20 points  
 **Armor equipped:** 10 points  
 
