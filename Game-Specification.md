@@ -42,7 +42,7 @@ Players will aim with the mouse and left-click to shoot. When a bullet connects 
 **Advanced Assault Rifle:** Long range weapon. Each bullet does a heart of damage.  
 **Shotgun:** Short range weapon. Fires a spread of multiple bullets each shot. Each bullet does half a heart of damage.  
 **Advanced Shotgun:** Medium range weapon. Fires more bullets per shot than the shotgun. Each bullet does half a heart of damage.  
-**Pistol:** Medium range weapon. Each bullet does a heart of damage.
+**Pistol:** Medium range weapon. Each bullet does a heart of damage.  
 **Shield:** Blocks all damage when raised. Player cannot shoot while raising their shield. Player will move slower when raising their shield.  
 
 ### Armor
