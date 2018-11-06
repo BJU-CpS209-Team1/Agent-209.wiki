@@ -3,7 +3,7 @@
 <hr>
 
 Unknown days:
-* 6:30 hours level design  
+* 6.5 hours level design  
 * 30 mins meeting
 
 <hr> 
@@ -11,3 +11,7 @@ Unknown days:
 Monday 11/5:  
 
 1.5 hours serialize stubs and testing
+
+Tuesday
+1hr lab
+1.5hr level design
