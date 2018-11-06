@@ -1,4 +1,4 @@
-# Insert Image Here
+![Model Diagram](https://github.com/BJU-CpS209-Team1/Royale-Platformer/raw/master/Images/ModelDiagram.png)
 
 # Game
 This manages a single game instance.
