@@ -1,0 +1,5 @@
+# [Proposal](https://github.com/BJU-CpS209-Team1/Royale-Platformer/wiki/Proposal)
+# [Game Specification](https://github.com/BJU-CpS209-Team1/Royale-Platformer/wiki/Game-Specification)
+# [Game Object Model](https://github.com/BJU-CpS209-Team1/Royale-Platformer/wiki/Game-Object-Model)
+# [High Score Design](https://github.com/BJU-CpS209-Team1/Royale-Platformer/wiki/High-Score-Design)
+# [Road Map](https://github.com/BJU-CpS209-Team1/Royale-Platformer/wiki/Road-Map)
