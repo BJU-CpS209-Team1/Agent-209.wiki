@@ -1,4 +1,8 @@
-**Total:** 7h
+**Total:** 8.5h
 
+Unknown days:
 * 6:30 hours level design  
 * 30 mins meeting
+
+Monday 11/5:
+1.5 hours serialize stubs and testing
