@@ -12,6 +12,7 @@ Monday 11/5:
 
 1.5 hours serialize stubs and testing
 
-Tuesday
+Tuesday  
+
 1hr lab  
 1.5hr level design
