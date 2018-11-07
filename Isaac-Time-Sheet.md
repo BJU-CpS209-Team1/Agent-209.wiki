@@ -2,7 +2,7 @@
 
 <hr>
 
-Unknown days:
+Start of project (unknown days):
 * 6.5 hours level design  
 * 30 mins meeting
 
