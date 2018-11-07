@@ -20,3 +20,4 @@ Start of project (unknown days):
 **Wednesday 11/7:**  
 
 1hr workday  
+1hr adding save/load methods, unit tests, and writing wiki
