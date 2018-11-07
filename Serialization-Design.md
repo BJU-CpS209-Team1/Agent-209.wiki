@@ -1,5 +1,3 @@
-# Serialization Design  
-
 An overview of how serialization and deserialization will work in this project.
 
 
