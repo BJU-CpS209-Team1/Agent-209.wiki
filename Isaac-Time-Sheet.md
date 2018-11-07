@@ -16,3 +16,7 @@ Start of project (unknown days):
 
 1hr lab  
 1.5hr level design
+
+**Wednesday 11/7:**  
+
+1hr workday  
