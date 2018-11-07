@@ -1,16 +1,16 @@
-**Total:** 8.5h
+**Total:** 10.75hr
 
 <hr>
 
 Start of project (unknown days):
-* 6.5 hours level design  
-* 30 mins meeting
+* 6.5hr level design  
+* 0.5hr meeting
 
 <hr> 
 
 **Monday 11/5:**  
 
-1.5 hours serialize stubs and testing
+1.5hr serialize stubs and testing
 
 **Tuesday 11/6:**  
 
@@ -20,4 +20,5 @@ Start of project (unknown days):
 **Wednesday 11/7:**  
 
 1hr workday  
-1hr adding save/load methods, unit tests, and writing wiki
+1hr adding save/load methods and unit tests
+0.25hr updating wiki
