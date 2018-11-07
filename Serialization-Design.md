@@ -23,7 +23,7 @@ enemy = (CharacterEnemy) enemy.Deserialize(data);
 The data will be stored in a textfile inside a hidden `.data` folder in the game's directory. The data file will have the following format:
 
 ```
-Key=Value;Key=Value1=|Key=value|,Value2;Key=Value1=|Key=value1,value2|,Value2;
+Key=Value;Key=|Value1=Key=value|,Value2;
 ```
 
 The key for this is as follows:  
