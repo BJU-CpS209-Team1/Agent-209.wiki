@@ -43,6 +43,8 @@ Example data file (pending model implementation):
 PlayerCharacter=CharacterPlayer.Scout;Characters=|Character1=CharacterPlayer.Scout|,|Character2=CharacterPlayer.Scout|,|Character3=CharacterPlayer.Scout|;
 ```
 
+## Links
+
 [Game class with Load/Save](https://github.com/BJU-CpS209-Team1/Royale-Platformer/blob/master/Model/Game.cs)
 
 [Unit Tests](https://github.com/BJU-CpS209-Team1/Royale-Platformer/tree/master/Model/SerializeTests)
