@@ -1,4 +1,4 @@
-**Total:** 6h 20m
+**Total:** 10h 20m
 
 * 11/2/18, 20m - Started writing game specification
 * 11/2/18, 30m - Discussed game mechanics with team
@@ -8,3 +8,7 @@
 * 11/3/18, 30m - Added skeleton model
 * 11/4/18, 1h - Worked on model & added game object model wiki page
 * 11/5/18, 2h - Worked on unit tests
+* 11/6/18, 1h - In-class work
+* 11/6/18, 1h - Figured out Urho w/ Xamarin
+* 11/9/18, 1h - In-class work
+* 11/9/18, 1h - Loading sprites
