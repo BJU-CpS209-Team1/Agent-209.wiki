@@ -16,4 +16,4 @@
 ### 11/8/18
 * .5h - Editing high score classes
 ### 11/9/18
-* 1h - Team meeting and 
+* 1h - Team meeting
