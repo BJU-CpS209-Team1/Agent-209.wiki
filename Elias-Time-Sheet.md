@@ -12,3 +12,4 @@
 * 11/6/18, 1h - Figured out Urho w/ Xamarin
 * 11/9/18, 1h - In-class work
 * 11/9/18, 1h - Loading sprites
+* 11/10/18, 1h - Basic Player Movement
