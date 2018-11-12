@@ -16,4 +16,9 @@
 ### 11/8/18
 * .5h - Editing high score classes
 ### 11/9/18
-* 1h - Team meeting and 
+* 1h - Team meeting
+### 11/10/18
+* 2h - WriteScores and ReadScores methods
+### 11/11/18
+* .25 - finish unit tests
+* 2.5h - UI screens
