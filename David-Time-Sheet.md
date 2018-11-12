@@ -1,4 +1,4 @@
-**Total:** 8.5 hours
+**Total:** 13.25 hours
 ### 11/2/18
 * .5h - Team meeting
 ### 11/3/18
@@ -22,3 +22,4 @@
 ### 11/11/18
 * .25 - finish unit tests
 * 2.5h - UI screens
+
