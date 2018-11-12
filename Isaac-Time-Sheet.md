@@ -22,3 +22,11 @@ Start of project (unknown days):
 1hr workday  
 1hr adding save/load methods and unit tests
 0.25hr updating wiki
+
+**Friday 11/9:**  
+
+1hr workday
+
+**Sunday 11/11:**  
+
+2.5hr MainPage UI. Create logo and other artwork, format MainPage Xaml
