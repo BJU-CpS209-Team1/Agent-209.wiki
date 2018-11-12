@@ -31,6 +31,6 @@ Start of project (unknown days):
 
 2.5hr MainPage UI. Create logo and other artwork, format MainPage Xaml
 
-**Sunday 11/11:**  
+**Monday 11/12:**  
 
 1.25hr MainPage UI. Create and add leaderboard, about, and help buttons
