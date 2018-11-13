@@ -3,11 +3,12 @@ Due 11/12/18
 
 | Features | Type | Developer(s) | Status |
 |:-------------------------:|:--------:|:-----:|:-----------:|
-| Simple Gameplay Mechanics | Required | Elias | In Progress |
-| Game Load/Save            | Required | Isaac | In Progress |
-| High Scores               | Required | David | In Progress |
-| Menu Screens              | Required | David | Not Started |
-| Level Design              | Required | Isaac | Complete    |
+| Simple Gameplay Mechanics | Required | Elias | Completed |
+| Game Load/Save            | Required | Isaac | Completed |
+| High Scores               | Required | David | Completed |
+| Menu Pages              | Required | David | Completed |
+| Main Menu Design              | Optional| Isaac| Completed |
+| Level Design              | Required | Isaac | Completed |
 
 # Beta
 Due 11/20/18
