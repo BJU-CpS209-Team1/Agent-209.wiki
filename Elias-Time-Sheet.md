@@ -1,4 +1,4 @@
-**Total:** 12h 20m
+**Total:** 13h 20m
 
 * 11/2/18, 20m - Started writing game specification
 * 11/2/18, 30m - Discussed game mechanics with team
@@ -14,3 +14,4 @@
 * 11/9/18, 1h - Loading sprites
 * 11/10/18, 1h - Basic player movement
 * 11/10/18, 1h - Improved player movement
+* 11/12/18, 1h - In-class work
