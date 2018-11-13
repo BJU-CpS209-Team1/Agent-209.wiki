@@ -1,4 +1,4 @@
-**Total:** 13.25 hours
+**Total:** 15.75 hours
 ### 11/2/18
 * .5h - Team meeting
 ### 11/3/18
@@ -20,6 +20,8 @@
 ### 11/10/18
 * 2h - WriteScores and ReadScores methods
 ### 11/11/18
-* .25 - finish unit tests
+* .25h - finish unit tests
 * 2.5h - UI screens
-
+### 11/12/18
+* .5h - finishing high score unit tests
+* 2h - UI menu screens
