@@ -21,7 +21,7 @@ Due 11/20/18
 | Sound Effects          | Required | David | Not Started |
 | Cheat Mode             | Required | Isaac | Not Started |
 | Animations             | Required | David | Not Started |
-| Player Classifications | Optional | Isaac | Not Started |
+| Player Classes | Optional | Isaac | Not Started |
 | Basic AI               | Required | Undecided | Not Started |
 | Highscore Completion   | Required | David | Not Started |
 | Serialization Completion | Required | Isaac | Not Started |
