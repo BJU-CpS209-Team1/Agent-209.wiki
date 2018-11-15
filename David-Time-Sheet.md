@@ -25,3 +25,9 @@
 ### 11/12/18
 * .5h - finishing high score unit tests
 * 2h - UI menu screens
+### 11/13/18
+* .5h - team meeting
+* .5h - editing high score classes
+### 11/14/18
+* .5h - team meeting
+* 2h - finishing high score classes
