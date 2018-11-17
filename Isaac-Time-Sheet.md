@@ -44,3 +44,7 @@ Start of project (unknown days):
 **Wednesday 11/14:**  
 
 1.25hr Workday, and update GUI to fullscreen
+
+**Wednesday 11/16:**  
+
+.75hr Workday, update GUI and other fixes to characters
