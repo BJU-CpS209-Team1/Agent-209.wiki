@@ -51,4 +51,4 @@ Start of project (unknown days):
 
 **Saturday 11/17:**  
 
-1.5hr Create video
+1.25hr Create video
