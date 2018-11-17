@@ -45,6 +45,10 @@ Start of project (unknown days):
 
 1.25hr Workday, and update GUI to fullscreen
 
-**Wednesday 11/16:**  
+**Friday 11/16:**  
 
 .75hr Workday, update GUI and other fixes to characters
+
+**Saturday 11/17:**  
+
+1.5hr Create video
