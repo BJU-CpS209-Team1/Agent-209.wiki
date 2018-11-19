@@ -22,6 +22,9 @@ Due 11/20/18
 | Cheat Mode             | Required | Isaac | Not Started |
 | Animations             | Required | David | Not Started |
 | Player Classes | Optional | Isaac | Not Started |
+| Audio Editing | Optional | Isaac | Completed |
+| Intro Video Editing | Optional | Isaac | Completed |
+| Cut-scene video player | Optional | Isaac | In Progress |
 | Basic AI               | Required | Undecided | Not Started |
 | Highscore Completion   | Required | David | Completed |
 | Serialization Completion | Required | Isaac | Not Started |
