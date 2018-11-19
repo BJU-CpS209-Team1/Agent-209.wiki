@@ -20,8 +20,8 @@ Start of project (unknown days):
 **Wednesday 11/7:**  
 
 1hr workday  
-1hr adding save/load methods and unit tests
-0.25hr updating wiki
+1hr adding save/load methods and unit tests  
+0.25hr updating wiki  
 
 **Friday 11/9:**  
 
@@ -33,8 +33,7 @@ Start of project (unknown days):
 
 **Monday 11/12:**  
 
-1.25hr MainPage UI. Create and add leaderboard, about, and help buttons
-
+1.25hr MainPage UI. Create and add leaderboard, about, and help buttons  
 4.25hr Load / Save
 
 **Tuesday 11/13:**  
@@ -52,5 +51,4 @@ Start of project (unknown days):
 **Saturday 11/17:**  
 
 1.25hr Create video  
-
 4.25hr Try to implement video player unsuccessfully
