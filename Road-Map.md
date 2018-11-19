@@ -23,8 +23,7 @@ Due 11/20/18
 | Animations             | Required | David | Not Started |
 | Player Classes | Optional | Isaac | Not Started |
 | Audio Editing | Optional | Isaac | Completed |
-| Intro Video Editing | Optional | Isaac | Completed |
-| Cut-scene video player | Optional | Isaac | In Progress |
+| Video Editing | Optional | Isaac | Completed |
 | Basic AI               | Required | Undecided | Not Started |
 | Highscore Completion   | Required | David | Completed |
 | Serialization Completion | Required | Isaac | Not Started |
