@@ -51,5 +51,6 @@ Start of project (unknown days):
 
 **Saturday 11/17:**  
 
-1.25hr Create video
+1.25hr Create video  
+
 4.25hr Try to implement video player unsuccessfully
