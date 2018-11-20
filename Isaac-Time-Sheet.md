@@ -66,6 +66,11 @@
 2.25hr Implement video and other UI tweaks  
 1.5hr Create HUD  
 
+**Tuesday 11/20:**  
+
+1hr Create Save button functionality
+1.5hr Create Main menu button functionality
+
 <hr>
 
 **Beta In Progress:** 10.25hr
