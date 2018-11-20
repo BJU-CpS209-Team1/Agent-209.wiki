@@ -52,3 +52,8 @@ Start of project (unknown days):
 
 1.25hr Create video  
 4.25hr Try to implement video player unsuccessfully
+
+**Monday 11/19:**  
+
+0.75hr In class workday, create difficulty page
+2.25hr Implement video and other UI tweaks
