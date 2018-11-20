@@ -36,6 +36,12 @@ Start of project (unknown days):
 1.25hr MainPage UI. Create and add leaderboard, about, and help buttons  
 4.25hr Load / Save
 
+<hr>
+
+Alpha Completed
+
+<hr>
+
 **Tuesday 11/13:**  
 
 .5hr workday
