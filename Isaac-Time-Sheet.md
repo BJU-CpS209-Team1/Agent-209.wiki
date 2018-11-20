@@ -69,7 +69,7 @@
 **Tuesday 11/20:**  
 
 1hr Create Save button functionality
-1.5hr Create Main menu button functionality
+2hr Create Main menu button functionality
 
 <hr>
 
