@@ -68,8 +68,9 @@
 
 **Tuesday 11/20:**  
 
-1hr Create Save button functionality
-2hr Create Main menu button functionality
+1hr Create Save button functionality  
+1hr Start Main menu button functionality
+1hr Fix fullscreen and implement UWP Utilities
 
 <hr>
 
