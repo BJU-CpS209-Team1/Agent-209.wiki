@@ -27,7 +27,7 @@ Due 11/20/18
 | Advanced Serialization | Required | Isaac | In Progress |
 | Audio Editing | Optional | Isaac | Completed |
 | Video Editing | Optional | Isaac | Completed |
-| Player Classes | Optional | Isaac | Not Started |
+| Player Classes | Optional | Undecided | Not Started |
 
 
 # Release Candidate
