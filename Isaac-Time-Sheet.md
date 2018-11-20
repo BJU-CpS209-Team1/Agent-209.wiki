@@ -2,9 +2,9 @@
 
 <hr>
 
-Start of project (unknown days):
-* 6.5hr level design  
-* 0.5hr meeting
+**Start of project (unknown days):**
+6.5hr level design  
+0.5hr meeting
 
 <hr> 
 
