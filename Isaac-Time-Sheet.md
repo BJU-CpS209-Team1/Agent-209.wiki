@@ -62,9 +62,9 @@
 
 **Monday 11/19:**  
 
-0.75hr In class workday, create difficulty page
-2.25hr Implement video and other UI tweaks
-1.5hr Create HUD
+0.75hr In class workday, create difficulty page  
+2.25hr Implement video and other UI tweaks  
+1.5hr Create HUD  
 
 <hr>
 
