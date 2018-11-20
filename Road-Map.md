@@ -24,7 +24,7 @@ Due 11/20/18
 | Animations             | Required | David | In Progress |
 | Basic AI               | Required | Undecided | Not Started |
 | Highscore Completion   | Required | David | Completed |
-| Advanced Serialization | Required | Isaac | In Progress |
+| Serialization Completion | Required | Isaac | In Progress |
 | Audio Editing | Optional | Isaac | Completed |
 | Video Editing | Optional | Isaac | Completed |
 | Player Classes | Optional | Undecided | Not Started |
