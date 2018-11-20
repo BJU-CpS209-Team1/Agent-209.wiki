@@ -38,7 +38,7 @@ Start of project (unknown days):
 
 <hr>
 
-Alpha Completed
+**Alpha Completed:** 22hr
 
 <hr>
 
