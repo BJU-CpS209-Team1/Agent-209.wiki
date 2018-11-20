@@ -1,4 +1,4 @@
-**Total:** 15.75 hours
+**Total:** 25.35 hours
 ### 11/2/18
 * .5h - Team meeting
 ### 11/3/18
@@ -31,3 +31,10 @@
 ### 11/14/18
 * .5h - team meeting
 * 2h - finishing high score classes
+### 11/17/18
+* 1.5h - researching state machines
+### 11/18/18
+* .5h - refining high score tests
+* 4h - figuring out animations
+### 11/20/18
+* 1h - team meeting and figuring out animations
