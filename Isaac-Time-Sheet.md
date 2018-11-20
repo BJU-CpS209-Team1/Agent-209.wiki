@@ -1,4 +1,4 @@
-**Total:** 22hr
+**Total:** 30.75hr
 
 <hr>
 
@@ -63,4 +63,10 @@
 **Monday 11/19:**  
 
 0.75hr In class workday, create difficulty page
-2.25hr Implement video and other UI tweaks
+2.25hr Implement video and other UI tweaks  
+
+<hr>
+
+**Beta In Progress:** 8.75hr
+
+<hr>
