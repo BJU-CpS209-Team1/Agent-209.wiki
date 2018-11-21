@@ -18,9 +18,9 @@ Due 11/20/18
 | Difficulty Levels      | Required | Elias | Completed |
 | Gear Pickup            | Required | Elias | Completed |
 | Combat                 | Required | Elias | Completed |
-| HUD            | Required | Isaac | Completed |
 | Basic AI               | Required | Elias | Completed |
 | Highscore Completion   | Required | David | Completed |
+| HUD            | Required | Isaac | Completed |
 | Save/Load Serialization | Required | Isaac | Completed |
 | Audio Editing | Optional | Isaac | Completed |
 | Video Editing | Optional | Isaac | Completed |
