@@ -1,4 +1,4 @@
-**Total:** 22h 20m
+**Total:** 27h 20m
 
 * 11/2/18, 20m - Started writing game specification
 * 11/2/18, 30m - Discussed game mechanics with team
@@ -22,3 +22,5 @@
 * 11/19/18, 1h - In-class work
 * 11/19/18, 2h - Working collision & physics. Added ability to skip intro
 * 11/19/18, 2h - Working pickups & fixed crash
+* 11/20/18, 1h - In-class work
+* 11/20/18, 4h - Physics, Combat, AI
