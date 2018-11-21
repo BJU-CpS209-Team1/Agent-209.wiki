@@ -39,7 +39,7 @@
 
 <hr>
 
-**Alpha Completed:** 22hr
+**Alpha Completed:** 15hr
 
 <hr>
 
