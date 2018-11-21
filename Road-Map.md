@@ -24,6 +24,7 @@ Due 11/20/18
 | Save/Load Serialization | Required | Isaac | Completed |
 | Audio Editing | Optional | Isaac | Completed |
 | Video Editing | Optional | Isaac | Completed |
+| Advanced UI | Optional | Isaac | Completed |
 
 
 # Release Candidate
