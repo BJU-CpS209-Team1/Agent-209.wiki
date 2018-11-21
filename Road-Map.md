@@ -18,16 +18,12 @@ Due 11/20/18
 | Difficulty Levels      | Required | Isaac | Completed |
 | Gear Pickup            | Required | Elias | Completed |
 | Combat                 | Required | Elias | Completed |
-| Sound Effects          | Required | David | Not Started |
-| Cheat Mode             | Required | Isaac | Not Started |
 | HUD            | Required | Isaac | Completed |
-| Animations             | Required | David | In Progress |
 | Basic AI               | Required | Elias | Completed |
 | Highscore Completion   | Required | David | Completed |
-| Serialization Completion | Required | Isaac | In Progress |
+| Save/Load Serialization | Required | Isaac | Completed |
 | Audio Editing | Optional | Isaac | Completed |
 | Video Editing | Optional | Isaac | Completed |
-| Player Classes | Optional | Undecided | Not Started |
 
 
 # Release Candidate
@@ -35,9 +31,13 @@ Due 11/30/18
 
 | Features | Type | Developer(s) | Status |
 |:-------------------------:|:--------:|:---------:|:-----------:|
+| Animations             | Required | David | In Progress |
+| Sound Effects          | Required | David | Not Started |
+| Cheat Mode             | Required | Isaac | Not Started |
+| Player Classes | Optional | Undecided | Not Started |
 | Advanced AI               | Optional | Elias     | Not Started |
 | Advanced Weapon Mechanics | Optional | Undecided | Not Started |
 | Line of Sight             | Optional | Elias     | Not Started |
 | Particle Effects          | Optional | David     | Not Started |
-| Basic Building            | Optional | Isaac     | Not Started |
-| Android Compatibility     | Optional | Isaac     | Not Started |
+| Basic Building            | Optional | Undecided | Not Started |
+| Android Compatibility     | Optional | Undecided | Not Started |
