@@ -33,8 +33,8 @@ Due 11/30/18
 | Features | Type | Developer(s) | Status |
 |:-------------------------:|:--------:|:---------:|:-----------:|
 | Animations             | Required | David | In Progress |
-| Sound Effects          | Required | David | Not Started |
-| Cheat Mode             | Required | Isaac | Not Started |
+| Sound Effects          | Required | Undecided | Not Started |
+| Cheat Mode             | Required | Undecided | Not Started |
 | Load Map | Required | Elias | In Progress |
 | Advanced AI               | Optional | Elias     | Not Started |
 | Line of Sight             | Optional | Elias     | Not Started |
