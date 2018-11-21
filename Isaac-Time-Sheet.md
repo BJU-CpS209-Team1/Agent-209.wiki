@@ -1,4 +1,4 @@
-**Total:** 32.25hr
+**Total:** 41.25hr
 
 <hr>
 
@@ -71,9 +71,11 @@
 1hr Create Save button functionality  
 1hr Start Main menu button functionality
 1hr Fix fullscreen and implement UWP Utilities
+3.5hr Update Save/Load
+.5hr Update GitHub Beta
 
 <hr>
 
-**Beta In Progress:** 10.25hr
+**Beta Completed:** 19.75hr
 
 <hr>
