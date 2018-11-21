@@ -15,7 +15,7 @@ Due 11/20/18
 
 | Features | Type | Developer(s) | Status |
 |:----------------------:|:--------:|:-----:|:-----------:|
-| Difficulty Levels      | Required | Isaac | Completed |
+| Difficulty Levels      | Required | Elias | Completed |
 | Gear Pickup            | Required | Elias | Completed |
 | Combat                 | Required | Elias | Completed |
 | HUD            | Required | Isaac | Completed |
