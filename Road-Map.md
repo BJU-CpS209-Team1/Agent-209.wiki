@@ -15,14 +15,14 @@ Due 11/20/18
 
 | Features | Type | Developer(s) | Status |
 |:----------------------:|:--------:|:-----:|:-----------:|
-| Difficulty Levels      | Required | Isaac | In Progress |
+| Difficulty Levels      | Required | Isaac | Completed |
 | Gear Pickup            | Required | Elias | Completed |
-| Combat                 | Required | Elias | Not Started |
+| Combat                 | Required | Elias | Completed |
 | Sound Effects          | Required | David | Not Started |
 | Cheat Mode             | Required | Isaac | Not Started |
 | HUD            | Required | Isaac | Completed |
 | Animations             | Required | David | In Progress |
-| Basic AI               | Required | Undecided | Not Started |
+| Basic AI               | Required | Elias | Completed |
 | Highscore Completion   | Required | David | Completed |
 | Serialization Completion | Required | Isaac | In Progress |
 | Audio Editing | Optional | Isaac | Completed |
