@@ -36,10 +36,12 @@ Due 11/30/18
 | Sound Effects          | Required | David | Not Started |
 | Cheat Mode             | Required | Isaac | Not Started |
 | Load Map | Required | Elias | In Progress |
-| Player Classes | Optional | Undecided | Not Started |
 | Advanced AI               | Optional | Elias     | Not Started |
-| Advanced Weapon Mechanics | Optional | Undecided | Not Started |
 | Line of Sight             | Optional | Elias     | Not Started |
 | Particle Effects          | Optional | David     | Not Started |
+| Advanced UI for other pages             | Optional| Isaac | Not Started |
+| Game Win/Lose UI             | Optional| Isaac | Not Started |
+| Player Classes | Optional | Undecided | Not Started |
 | Basic Building            | Optional | Undecided | Not Started |
 | Android Compatibility     | Optional | Undecided | Not Started |
+| Advanced Weapon Mechanics | Optional | Undecided | Not Started |
