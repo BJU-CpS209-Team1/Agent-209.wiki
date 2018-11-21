@@ -34,6 +34,7 @@ Due 11/30/18
 | Animations             | Required | David | In Progress |
 | Sound Effects          | Required | David | Not Started |
 | Cheat Mode             | Required | Isaac | Not Started |
+| Load Map | Required | Elias | In Progress |
 | Player Classes | Optional | Undecided | Not Started |
 | Advanced AI               | Optional | Elias     | Not Started |
 | Advanced Weapon Mechanics | Optional | Undecided | Not Started |
