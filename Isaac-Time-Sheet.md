@@ -79,3 +79,13 @@
 **Beta Completed:** 19.5hr
 
 <hr>
+
+**Saturday 11/24:**  
+
+1.25hr Finish serialization methods (need organized and refactored), other small changes
+
+<hr>
+
+**Release Candidate In Progress:** 1.25hr
+
+<hr>
