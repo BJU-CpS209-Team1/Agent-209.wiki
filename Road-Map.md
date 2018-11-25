@@ -37,12 +37,12 @@ Due 11/30/18
 | Particle Effects          | Optional | David     | Not Started |
 | Load Map                  | Required | Elias     | In Progress |
 | Advanced AI               | Optional | Elias     | Not Started |
-| Line of Sight             | Optional | Elias     | Not Started |
 | Sound Effects             | Required | Isaac     | Completed |
 | Player Classes            | Optional | Isaac     | Not Started |
 | Advanced Weapon Mechanics | Optional | Undecided | Not Started |
-| ~~Basic Building~~            | Unlikely | Undecided | Not Started |
-| ~~Android Compatibility~~     | Unlikely | Undecided | Not Started |
+| ~~Line of Sight~~             | Optional | Elias | Not Started |
+| ~~Basic Building~~            | Unlikely | Isaac | Not Started |
+| ~~Android Compatibility~~     | Unlikely | David | Not Started |
 
 # Release
 Due 12/5/18
