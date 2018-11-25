@@ -40,7 +40,7 @@ Due 11/30/18
 | Sound Effects             | Required | Isaac     | Completed |
 | Player Classes            | Optional | Isaac     | Not Started |
 | Advanced Weapon Mechanics | Optional | Undecided | Not Started |
-| ~~Line of Sight~~             | Optional | Elias | Not Started |
+| ~~Line of Sight~~             | Unlikely | Elias | Not Started |
 | ~~Basic Building~~            | Unlikely | Isaac | Not Started |
 | ~~Android Compatibility~~     | Unlikely | David | Not Started |
 
