@@ -1,4 +1,4 @@
-**Total:** 41.5hr
+**Total:** 45hr
 
 <hr>
 
