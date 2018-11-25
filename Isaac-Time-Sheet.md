@@ -86,7 +86,9 @@
 
 **Sunday 11/25:**  
 
-.75hr Add sound effects
+.75hr Add sound effects  
+
+1hr Add Player class selector
 
 <hr>
 
