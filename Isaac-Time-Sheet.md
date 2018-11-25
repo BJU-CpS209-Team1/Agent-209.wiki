@@ -94,6 +94,6 @@
 
 <hr>
 
-**Release Candidate In Progress:** 3hr
+**Release Candidate In Progress:** 3.5hr
 
 <hr>
