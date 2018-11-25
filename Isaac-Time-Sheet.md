@@ -92,6 +92,6 @@
 
 <hr>
 
-**Release Candidate In Progress:** 2hr
+**Release Candidate In Progress:** 3hr
 
 <hr>
