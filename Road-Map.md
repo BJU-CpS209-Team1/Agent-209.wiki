@@ -32,16 +32,22 @@ Due 11/30/18
 
 | Features | Type | Developer(s) | Status |
 |:-------------------------:|:--------:|:---------:|:-----------:|
-| Animations             | Required | David | In Progress |
-| Sound Effects          | Required | Undecided | Not Started |
-| Cheat Mode             | Required | Undecided | Not Started |
-| Load Map | Required | Elias | In Progress |
+| Animations                | Required | David     | In Progress |
+| Cheat Mode                | Required | David     | Not Started |
+| Particle Effects          | Optional | David     | Not Started |
+| Load Map                  | Required | Elias     | In Progress |
 | Advanced AI               | Optional | Elias     | Not Started |
 | Line of Sight             | Optional | Elias     | Not Started |
-| Particle Effects          | Optional | David     | Not Started |
-| Advanced UI for other pages             | Optional| Isaac | Not Started |
-| Game Win/Lose UI             | Optional| Isaac | Not Started |
-| Player Classes | Optional | Undecided | Not Started |
-| Basic Building            | Optional | Undecided | Not Started |
-| Android Compatibility     | Optional | Undecided | Not Started |
+| Sound Effects             | Required | Isaac     | Completed |
+| Player Classes            | Optional | Isaac     | Not Started |
 | Advanced Weapon Mechanics | Optional | Undecided | Not Started |
+| ~~Basic Building~~            | Unlikely | Undecided | Not Started |
+| ~~Android Compatibility~~     | Unlikely | Undecided | Not Started |
+
+# Release
+Due 12/5/18
+
+| Features | Type | Developer(s) | Status |
+|:-------------------------:|:--------:|:---------:|:-----------:|
+| Standardize other UI pages             | Optional| Isaac | Not Started |
+| Game Win/Lose video polish             | Optional| Isaac | Not Started |
