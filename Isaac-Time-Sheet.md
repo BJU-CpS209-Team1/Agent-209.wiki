@@ -88,7 +88,9 @@
 
 .75hr Add sound effects  
 
-1hr Add Player class selector
+1hr Add Player class selector  
+
+0.5 Improve class sprite loading
 
 <hr>
 
