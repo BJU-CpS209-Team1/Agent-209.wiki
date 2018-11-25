@@ -36,6 +36,7 @@ Due 11/30/18
 | Cheat Mode                | Required | David     | Not Started |
 | Particle Effects          | Optional | David     | Not Started |
 | Load Map                  | Required | Elias     | In Progress |
+| Collision System          | Required | Elias     | In Progress |
 | Advanced AI               | Optional | Elias     | Not Started |
 | Sound Effects             | Required | Isaac     | Completed   |
 | Player Classes            | Optional | Isaac     | Completed   |
