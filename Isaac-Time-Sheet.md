@@ -84,8 +84,12 @@
 
 1.25hr Finish serialization methods (need organized and refactored), other small changes
 
+**Sunday 11/25:**  
+
+.75hr Add sound effects
+
 <hr>
 
-**Release Candidate In Progress:** 1.25hr
+**Release Candidate In Progress:** 2hr
 
 <hr>
