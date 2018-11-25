@@ -49,5 +49,7 @@ Due 12/5/18
 
 | Features | Type | Developer(s) | Status |
 |:-------------------------:|:--------:|:---------:|:-----------:|
+| Reformat Serialization and Save/Load   | Required| Isaac | Not Started |
+| Update Save/Load unit tests            | Required| Isaac | Not Started |
 | Standardize other UI pages             | Optional| Isaac | Not Started |
 | Game Win/Lose video polish             | Optional| Isaac | Not Started |
