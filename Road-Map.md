@@ -37,8 +37,8 @@ Due 11/30/18
 | Particle Effects          | Optional | David     | Not Started |
 | Load Map                  | Required | Elias     | In Progress |
 | Advanced AI               | Optional | Elias     | Not Started |
-| Sound Effects             | Required | Isaac     | Completed |
-| Player Classes            | Optional | Isaac     | Not Started |
+| Sound Effects             | Required | Isaac     | Completed   |
+| Player Classes            | Optional | Isaac     | In Progress |
 | Advanced Weapon Mechanics | Optional | Undecided | Not Started |
 | ~~Line of Sight~~             | Unlikely | Elias | Not Started |
 | ~~Basic Building~~            | Unlikely | Isaac | Not Started |
