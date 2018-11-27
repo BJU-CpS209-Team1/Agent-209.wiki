@@ -100,7 +100,9 @@
 
 1.5hr Add weapons  
 
-.5hr Add Win/Lose logic and screens
+.5hr Add Win/Lose logic and screens  
+
+.25hr Update shooting images and sound effects
 
 <hr>
 
