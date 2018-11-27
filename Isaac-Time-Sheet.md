@@ -1,4 +1,4 @@
-**Total:** 45hr
+**Total:** 47.25hr
 
 <hr>
 
@@ -104,6 +104,6 @@
 
 <hr>
 
-**Release Candidate In Progress:** 3.5hr
+**Release Candidate In Progress:** 5.75hr
 
 <hr>
