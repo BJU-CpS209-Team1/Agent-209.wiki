@@ -40,10 +40,7 @@ Due 11/30/18
 | Advanced AI               | Optional | Elias     | Not Started |
 | Sound Effects             | Required | Isaac     | Completed   |
 | Player Classes            | Optional | Isaac     | Completed   |
-| Advanced Weapon Mechanics | Optional | Isaac     | Not Started |
-| ~~Line of Sight~~             | Unlikely | Elias | Not Started |
-| ~~Basic Building~~            | Unlikely | Isaac | Not Started |
-| ~~Android Compatibility~~     | Unlikely | David | Not Started |
+| Advanced Weapon Mechanics | Optional | Isaac     | Completed   |
 
 # Release
 Due 12/5/18
