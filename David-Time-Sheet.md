@@ -1,4 +1,4 @@
-**Total:** 25.35 hours
+**Total:** 30.85 hours
 ### 11/2/18
 * .5h - Team meeting
 ### 11/3/18
@@ -38,3 +38,9 @@
 * 4h - figuring out animations
 ### 11/20/18
 * 1h - team meeting and figuring out animations
+### 11/23/18
+* 1h - working on animations
+### 11/24/18
+* 1h - working on animations
+### 11/26/18
+* 3.5h - working on animations
