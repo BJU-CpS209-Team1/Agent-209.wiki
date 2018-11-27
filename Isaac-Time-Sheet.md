@@ -100,6 +100,8 @@
 
 1.5hr Add weapons  
 
+.5hr Add Win/Lose logic and screens
+
 <hr>
 
 **Release Candidate In Progress:** 3.5hr
