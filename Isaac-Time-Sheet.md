@@ -90,7 +90,15 @@
 
 1hr Add Player class selector  
 
-0.5 Improve class sprite loading
+0.5 Improve class sprite loading  
+
+**Monday 11/26:**  
+
+.25hr Test map unsuccessfully
+
+**Tuesday 11/26:**    
+
+1.5hr Add weapons  
 
 <hr>
 
