@@ -41,7 +41,7 @@ Due 11/30/18
 | Sound Effects             | Required | Isaac     | Completed   |
 | Player Classes            | Optional | Isaac     | Completed   |
 | Advanced Weapon Mechanics | Optional | Isaac     | Completed   |
-| Win/Lose logic | Required | Isaac     | In Progress |
+| Win/Lose logic | Required | Isaac     | Completed |
 
 # Release
 Due 12/5/18
