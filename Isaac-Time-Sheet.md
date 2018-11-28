@@ -1,4 +1,4 @@
-**Total:** 47.5hr
+**Total:** 51.25hr
 
 <hr>
 
@@ -104,10 +104,10 @@
 
 .25hr Update shooting images and sound effects  
 
-3.25hr Add Schaub Mode (cheat mode)
+3.5hr Add Schaub Mode (cheat mode)
 
 <hr>
 
-**Release Candidate In Progress:** 5.75hr
+**Release Candidate In Progress:** 9.5hr
 
 <hr>
