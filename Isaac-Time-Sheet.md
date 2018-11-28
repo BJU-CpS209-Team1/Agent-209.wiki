@@ -102,7 +102,9 @@
 
 .5hr Add Win/Lose logic and screens  
 
-.25hr Update shooting images and sound effects
+.25hr Update shooting images and sound effects  
+
+2.5hr Add Schaub Mode (cheat mode)
 
 <hr>
 
