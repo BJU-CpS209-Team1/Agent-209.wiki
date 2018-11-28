@@ -1,4 +1,4 @@
-**Total:** 45hr
+**Total:** 51.75hr
 
 <hr>
 
@@ -90,10 +90,26 @@
 
 1hr Add Player class selector  
 
-0.5 Improve class sprite loading
+0.5 Improve class sprite loading  
+
+**Monday 11/26:**  
+
+.25hr Test map unsuccessfully
+
+**Tuesday 11/26:**    
+
+1.5hr Add weapons  
+
+.5hr Add Win/Lose logic and screens  
+
+.25hr Update shooting images and sound effects  
+
+3.5hr Add Schaub Mode (cheat mode)  
+
+0.5 Fix merge changes
 
 <hr>
 
-**Release Candidate In Progress:** 3.5hr
+**Release Candidate In Progress:** 9.5hr
 
 <hr>

@@ -33,17 +33,15 @@ Due 11/30/18
 | Features | Type | Developer(s) | Status |
 |:-------------------------:|:--------:|:---------:|:-----------:|
 | Animations                | Required | David     | In Progress |
-| Cheat Mode                | Required | David     | Not Started |
 | Particle Effects          | Optional | David     | Not Started |
 | Load Map                  | Required | Elias     | In Progress |
 | Collision System          | Required | Elias     | In Progress |
 | Advanced AI               | Optional | Elias     | Not Started |
 | Sound Effects             | Required | Isaac     | Completed   |
+| Cheat Mode                | Required | David     | Completed    |
+| Win/Lose logic | Required | Isaac     | Completed |
 | Player Classes            | Optional | Isaac     | Completed   |
-| Advanced Weapon Mechanics | Optional | Isaac     | Not Started |
-| ~~Line of Sight~~             | Unlikely | Elias | Not Started |
-| ~~Basic Building~~            | Unlikely | Isaac | Not Started |
-| ~~Android Compatibility~~     | Unlikely | David | Not Started |
+| Advanced Weapon Mechanics | Optional | Isaac     | Completed   |
 
 # Release
 Due 12/5/18
