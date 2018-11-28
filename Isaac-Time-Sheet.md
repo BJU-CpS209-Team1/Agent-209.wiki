@@ -1,4 +1,4 @@
-**Total:** 51.5hr
+**Total:** 51.75hr
 
 <hr>
 
@@ -106,7 +106,7 @@
 
 3.5hr Add Schaub Mode (cheat mode)  
 
-0.25 Fix merge changes
+0.5 Fix merge changes
 
 <hr>
 
