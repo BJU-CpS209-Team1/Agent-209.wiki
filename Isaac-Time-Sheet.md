@@ -1,4 +1,4 @@
-**Total:** 51.25hr
+**Total:** 51.5hr
 
 <hr>
 
@@ -104,7 +104,9 @@
 
 .25hr Update shooting images and sound effects  
 
-3.5hr Add Schaub Mode (cheat mode)
+3.5hr Add Schaub Mode (cheat mode)  
+
+0.25 Fix merge changes
 
 <hr>
 
