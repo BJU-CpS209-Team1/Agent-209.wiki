@@ -104,7 +104,7 @@
 
 .25hr Update shooting images and sound effects  
 
-2.5hr Add Schaub Mode (cheat mode)
+3hr Add Schaub Mode (cheat mode)
 
 <hr>
 
