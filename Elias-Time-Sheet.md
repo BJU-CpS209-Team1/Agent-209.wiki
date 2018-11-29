@@ -26,3 +26,4 @@
 * 11/20/18, 4h - Physics, Combat, AI
 * 11/27/18, 1h - In-class work
 * 11/27/18, 3h - Tweaks & basic map loading
+* 11/28/18, 3h - Map hitboxes fixed & other tweaks
