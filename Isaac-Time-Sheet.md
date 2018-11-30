@@ -1,4 +1,4 @@
-**Total:** 51.75hr
+**Total:** 52hr
 
 <hr>
 
@@ -108,8 +108,11 @@
 
 0.5 Fix merge changes
 
+**Friday 11/30**
+0.25hr bug testing
+
 <hr>
 
-**Release Candidate In Progress:** 9.5hr
+**Release Candidate In Progress:** 9.75hr
 
 <hr>
