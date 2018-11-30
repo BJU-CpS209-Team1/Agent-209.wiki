@@ -1,4 +1,4 @@
-**Total:** 38h 20m
+**Total:** 39h
 
 * 11/2/18, 20m - Started writing game specification
 * 11/2/18, 30m - Discussed game mechanics with team
@@ -29,3 +29,4 @@
 * 11/28/18, 3h - Map hitboxes fixed & other tweaks
 * 11/29/18, 2h - Expanded map
 * 11/29/18, 2h - Random pickups, player spawns, and enemy spawns
+* 11/29/18, 40m - Enemy gravity & jumping
