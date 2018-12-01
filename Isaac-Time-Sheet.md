@@ -3,8 +3,6 @@
 <hr>
 
 **Start of project (unknown days):**  
-
-6.5hr level design  
 0.5hr meeting
 
 <hr> 
@@ -15,8 +13,7 @@
 
 **Tuesday 11/6:**  
 
-1hr lab  
-1.5hr level design
+1hr lab 
 
 **Wednesday 11/7:**  
 
