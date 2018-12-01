@@ -33,7 +33,7 @@ Due 11/30/18
 | Features | Type | Developer(s) | Status |
 |:-------------------------:|:--------:|:---------:|:-------:|
 | Animations                | Required | David | Completed   |
-| Particle Effects          | Optional | David | In Progress |
+| Advanced Scoring | Required | David | Completed   |
 | Load Map                  | Required | Elias | Completed   |
 | Collision System          | Required | Elias | Completed   |
 | Advanced AI               | Optional | Elias | Completed   |
