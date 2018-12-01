@@ -38,10 +38,11 @@ Due 11/30/18
 | Collision System          | Required | Elias     | Completed   |
 | Advanced AI               | Optional | Elias     | Completed   |
 | Sound Effects             | Required | Isaac     | Completed   |
-| Cheat Mode                | Required | David     | Completed   |
+| Schaub Mode (cheat mode)             | Required | Isaac | Completed   |
 | Win/Lose logic            | Required | Isaac     | Completed   |
 | Player Classes            | Optional | Isaac     | Completed   |
 | Advanced Weapon Mechanics | Optional | Isaac     | Completed   |
+| Advanced UI | Optional | Isaac     | Completed   |
 
 # Release
 Due 12/5/18
