@@ -1,10 +1,8 @@
-**Total:** 51.75hr
+**Total:** 44hr
 
 <hr>
 
 **Start of project (unknown days):**  
-
-6.5hr level design  
 0.5hr meeting
 
 <hr> 
@@ -15,8 +13,7 @@
 
 **Tuesday 11/6:**  
 
-1hr lab  
-1.5hr level design
+1hr lab 
 
 **Wednesday 11/7:**  
 
@@ -39,7 +36,7 @@
 
 <hr>
 
-**Alpha Completed:** 15hr
+**Alpha Completed:** 7hr
 
 <hr>
 
@@ -108,8 +105,11 @@
 
 0.5 Fix merge changes
 
+**Friday 11/30**
+0.25hr bug testing
+
 <hr>
 
-**Release Candidate In Progress:** 9.5hr
+**Release Candidate In Progress:** 9.75hr
 
 <hr>

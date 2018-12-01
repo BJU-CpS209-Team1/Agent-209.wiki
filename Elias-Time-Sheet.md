@@ -1,4 +1,4 @@
-**Total:** 31h 20m
+**Total:** 42h
 
 * 11/2/18, 20m - Started writing game specification
 * 11/2/18, 30m - Discussed game mechanics with team
@@ -26,3 +26,10 @@
 * 11/20/18, 4h - Physics, Combat, AI
 * 11/27/18, 1h - In-class work
 * 11/27/18, 3h - Tweaks & basic map loading
+* 11/28/18, 3h - Map hitboxes fixed & other tweaks
+* 11/29/18, 2h - Expanded map
+* 11/29/18, 2h - Random pickups, player spawns, and enemy spawns
+* 11/29/18, 40m - Enemy gravity & jumping
+* 11/30/18, 1h - In-class work
+* 11/30/18, 1h - Added AI shooting & made difficulty affect pickup spawn rate
+* 11/30/18, 1h - Added AI shielding & made difficulty affect enemy spawn rate
