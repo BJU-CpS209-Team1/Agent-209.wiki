@@ -1,4 +1,4 @@
-**Total:** 52hr
+**Total:** 44hr
 
 <hr>
 
@@ -36,7 +36,7 @@
 
 <hr>
 
-**Alpha Completed:** 15hr
+**Alpha Completed:** 7hr
 
 <hr>
 
