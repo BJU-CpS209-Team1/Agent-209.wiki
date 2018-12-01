@@ -107,6 +107,7 @@
 
 **Friday 11/30**
 0.25hr bug testing
+2.25hr Bug updates, shield, other updates
 
 <hr>
 
