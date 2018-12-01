@@ -1,4 +1,4 @@
-**Total:** 44hr
+**Total:** 44.5hr
 
 <hr>
 
@@ -36,7 +36,7 @@
 
 <hr>
 
-**Alpha Completed:** 7hr
+**Alpha Completed:** 12.25hr
 
 <hr>
 
@@ -73,7 +73,7 @@
 
 <hr>
 
-**Beta Completed:** 19.5hr
+**Beta Completed:** 19.25hr
 
 <hr>
 
@@ -111,6 +111,6 @@
 
 <hr>
 
-**Release Candidate In Progress:** 9.75hr
+**Release Candidate In Progress:** 12.5hr
 
 <hr>
