@@ -1,4 +1,4 @@
-**Total:** 34.85 hours
+**Total:** 45.75 hours
 ### 11/2/18
 * .5h - Team meeting
 ### 11/3/18
@@ -48,3 +48,11 @@
 * 1h - Team meeting
 * 3h - Working on animations
 * .5h - Fixing merge conflicts
+### 11/28/18
+* 3h - Working on animations
+### 11/29/18
+* 1.25h - Working on animations
+* 1h - Working on particle effects
+### 11/30/18
+* 2.5h - Team meeting and working on scores
+* 2h - Working on scores
