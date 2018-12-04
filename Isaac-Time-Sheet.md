@@ -114,3 +114,6 @@
 **Release Candidate In Progress:** 12.5hr
 
 <hr>
+
+**Monday 12/3**
+6hr Bug testing/fixing, UI and sound updates
