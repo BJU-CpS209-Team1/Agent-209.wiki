@@ -1,4 +1,4 @@
-**Total:** 45.75 hours
+**Total:** 49 hours
 ### 11/2/18
 * .5h - Team meeting
 ### 11/3/18
@@ -56,3 +56,8 @@
 ### 11/30/18
 * 2.5h - Team meeting and working on scores
 * 2h - Working on scores
+### 11/2/18
+* 1.5h - Team meeting and commenting
+### 11/4/18
+* 1h - Commenting
+* .75 - Fixing animation bugs with Isaac
