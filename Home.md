@@ -2,16 +2,16 @@
 
 <hr>
 
-## [Game Specification](https://github.com/BJU-CpS209-Team1/Royale-Platformer/wiki/Game-Specification)
+### [Game Specification](https://github.com/BJU-CpS209-Team1/Royale-Platformer/wiki/Game-Specification)
 
 <hr>
 
-## [Design](https://github.com/BJU-CpS209-Team1/Royale-Platformer/wiki/Design)
+### [Design](https://github.com/BJU-CpS209-Team1/Royale-Platformer/wiki/Design)
 
 <hr>
 
-## [Road Map](https://github.com/BJU-CpS209-Team1/Royale-Platformer/wiki/Road-Map)
+### [Road Map](https://github.com/BJU-CpS209-Team1/Royale-Platformer/wiki/Road-Map)
 
 <hr>
 
-## [Serialization Design](https://github.com/BJU-CpS209-Team1/Royale-Platformer/wiki/Serialization-Design)
+### [Serialization Design](https://github.com/BJU-CpS209-Team1/Royale-Platformer/wiki/Serialization-Design)
