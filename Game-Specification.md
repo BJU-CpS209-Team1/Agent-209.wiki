@@ -53,7 +53,7 @@ Players will aim with the mouse and press E to shoot. When a bullet connects wit
 **Advanced Assault Rifle:** Long range weapon. Each bullet does slight damage with fast cooldown.  
 **Shotgun:** Short range weapon. Fires a spread of multiple bullets each shot. Each bullet does slight damage with longer cooldown.  
 **Advanced Shotgun:** Medium range weapon. Bullet spread is decreased from shotgun. Each bullet does small damage with medium cooldown.  
-**Pistol:** Medium range weapon that fires two shots at a time. Each bullet does small damage. Medium accuracy and medium cooldown.  
+**Pistol:** Medium range weapon that fires two shots at a time. Each bullet does medium damage. Medium accuracy and medium cooldown.  
 **Advanced Pistol:** Medium range weapon. Accuracy is higher than pistol and cooldown is shorter. 
 
 ### Armor
@@ -63,16 +63,16 @@ There will only be one type of armor in the game. It will automatically be picke
 There are two difficulty levels: normal and hardcore. Hardcore has a shorter game length, more enemies, higher scores, and fewer pickups.
 
 ## Cheat Mode
-Cheat mode (a.k.a Schaub Mode): play as a boss character with multiple easter eggs.
+Cheat mode (a.k.a Schaub Mode): play as a boss character with multiple easter eggs. Player will have 10x health and super powerful weapon.
 
 ## Losing
 The player will lose when they run out of health or the timer runs out.
 
 ## Scoring
-**Enemy eliminated by player:** 100 points  
-**Weapon upgraded:** 20 points  
-**Armor equipped:** 10 points  
-**Hardcore multiplier** 1.5x  
+**Enemy eliminated by player:** 100 points    
+**Weapon upgraded:** 20 points    
+**Armor equipped:** 10 points    
+**Hardcore multiplier** 1.5x    
 
 ## AI Players
 Computer controlled players will spawn randomly across the map. Their class will randomly be selected. They will collect upgrades and armor like the player. They will randomly roam the map looking for gear. They will shoot nearby players and other AI. Their accuracy is dependent on the difficulty level.
@@ -90,9 +90,9 @@ Initially the game will be Windows-only. It will use the UrhoSharp engine. Andro
 No marketing. Total costs: $4.50
 
 ## Demographics
-**Age:** 12+  
-**Gender:** Everyone (including non-binary)
-**Difficulty:** Casual to intermediate players
+**Age:** 12+    
+**Gender:** Everyone (including non-binary)  
+**Difficulty:** Casual to intermediate players  
 
 ## Platforms & Monetization
 The game will initially only be on Windows. Possible Android support in the future. The game will not be monetized.
@@ -102,7 +102,7 @@ English only. The only text in the game will be in the menus, so non-English spe
 
 # Future Ideas
 * Change art style to something similar to [Nuclear Throne](https://img.itch.zone/aW1hZ2UvNDc0NzYvMjA2MzY1LnBuZw==/original/lW%2FZxI.png).
-* Networked multiplayer
-* Buildable boxes
-* Multiple leves
+* Networked multiplayer  
+* Buildable boxes  
+* Multiple leves  
 * Balance classes
