@@ -1,5 +1,4 @@
-![logo](https://i.postimg.cc/NMzKBY5W/logo.png)
-![description](https://i.postimg.cc/zf3LMVfn/mission.png)
+![Title Screen](https://i.postimg.cc/t4phtPqS/Untitled.png)  
 
 ## [Game Specification](https://github.com/BJU-CpS209-Team1/Royale-Platformer/wiki/Game-Specification)
 ## [Design](https://github.com/BJU-CpS209-Team1/Royale-Platformer/wiki/Design)
