@@ -43,13 +43,3 @@ Due 11/30/18
 | Player Classes            | Optional | Isaac | Completed   |
 | Advanced Weapon Mechanics | Optional | Isaac | Completed   |
 | Advanced UI               | Optional | Isaac | Completed   |
-
-# Release
-Due 12/5/18
-
-| Features | Type | Developer(s) | Status |
-|:------------------------------------:|:--------:|:---------:|:-----------:|
-| Reformat Serialization and Save/Load | Required| Isaac | Not Started |
-| Update Save/Load unit tests          | Required| Isaac | Not Started |
-| Standardize other UI pages           | Optional| Isaac | Not Started |
-| Game Win/Lose video polish           | Optional| Isaac | Not Started |
