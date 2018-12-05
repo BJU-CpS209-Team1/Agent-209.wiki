@@ -121,3 +121,4 @@
 **Tuesday 12/4**  
 .75hr workday  
 1hr Bug fixing image loading with David
+.75hr update documentation
