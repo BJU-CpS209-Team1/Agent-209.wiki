@@ -15,3 +15,5 @@
 <hr>
 
 ### [Serialization Design](https://github.com/BJU-CpS209-Team1/Royale-Platformer/wiki/Serialization-Design)
+
+<hr>
