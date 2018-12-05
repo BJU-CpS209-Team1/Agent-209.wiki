@@ -118,6 +118,6 @@
 **Monday 12/3**
 6hr Bug testing/fixing, UI and sound updates
 
-**Tuesday 12/4**
+**Tuesday 12/4**  
 .75hr workday  
 1hr Bug fixing image loading with David
