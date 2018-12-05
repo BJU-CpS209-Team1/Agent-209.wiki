@@ -33,7 +33,7 @@ Due 11/30/18
 | Features | Type | Developer(s) | Status |
 |:-------------------------:|:--------:|:---------:|:-------:|
 | Animations                | Required | David | Completed   |
-| Particle Effects          | Optional | David | In Progress |
+| Advanced Scoring | Required | David | Completed   |
 | Load Map                  | Required | Elias | Completed   |
 | Collision System          | Required | Elias | Completed   |
 | Advanced AI               | Optional | Elias | Completed   |
@@ -43,13 +43,3 @@ Due 11/30/18
 | Player Classes            | Optional | Isaac | Completed   |
 | Advanced Weapon Mechanics | Optional | Isaac | Completed   |
 | Advanced UI               | Optional | Isaac | Completed   |
-
-# Release
-Due 12/5/18
-
-| Features | Type | Developer(s) | Status |
-|:------------------------------------:|:--------:|:---------:|:-----------:|
-| Reformat Serialization and Save/Load | Required| Isaac | Not Started |
-| Update Save/Load unit tests          | Required| Isaac | Not Started |
-| Standardize other UI pages           | Optional| Isaac | Not Started |
-| Game Win/Lose video polish           | Optional| Isaac | Not Started |

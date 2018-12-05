@@ -1,4 +1,4 @@
-**Total:** 44hr
+**Total:** 55hr
 
 <hr>
 
@@ -7,7 +7,7 @@
 
 <hr> 
 
-**Monday 11/5:**  
+**Monday 11/5:**    
 
 1.5hr serialize stubs and testing
 
@@ -36,7 +36,7 @@
 
 <hr>
 
-**Alpha Completed:** 7hr
+**Alpha Completed:** 12.25hr
 
 <hr>
 
@@ -73,7 +73,7 @@
 
 <hr>
 
-**Beta Completed:** 19.5hr
+**Beta Completed:** 19.25hr
 
 <hr>
 
@@ -107,9 +107,25 @@
 
 **Friday 11/30**
 0.25hr bug testing
+2.25hr Bug updates, shield, other updates
 
 <hr>
 
-**Release Candidate In Progress:** 9.75hr
+**Release Candidate Finished:** 12.5hr
+
+<hr>
+
+**Monday 12/3**
+6hr Bug testing/fixing, UI and sound updates
+
+**Tuesday 12/4**  
+.75hr workday  
+1hr Bug fixing image loading with David
+.75hr update documentation
+2hr Bug fixing and commenting
+
+<hr>
+
+**Release In Progress:** 10.5hr
 
 <hr>
