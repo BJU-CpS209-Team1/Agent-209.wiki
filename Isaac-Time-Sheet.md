@@ -1,4 +1,4 @@
-**Total:** 44.5hr
+**Total:** 55hr
 
 <hr>
 
@@ -111,7 +111,7 @@
 
 <hr>
 
-**Release Candidate In Progress:** 12.5hr
+**Release Candidate Finished:** 12.5hr
 
 <hr>
 
@@ -122,3 +122,10 @@
 .75hr workday  
 1hr Bug fixing image loading with David
 .75hr update documentation
+2hr Bug fixing and commenting
+
+<hr>
+
+**Release In Progress:** 10.5hr
+
+<hr>
