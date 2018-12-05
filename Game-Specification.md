@@ -1,22 +1,33 @@
 # Gameplay
 ## Goals
-**Overall:** Be the last player alive  
-**Short-term:** Upgrade gear, stay alive, eliminate other players
+**Overall:** Eliminate all other players before time runs out  
+
+**Short-term:** Upgrade gear, stay alive
 
 ## User Skills
 * Use keyboard-based movement controls
-* Use the mouse to aim and shoot
+* Use mouse to aim
 * Strategize
 
 ## Game Mechanics
 ### Movement
-Players will move their character with WASD and jump with spacebar. There will not be fall-damage.
+| Key| Function|
+| ------------- | -----|
+| A      | Move Left|
+| D      |   Move Right |
+| Space |    Jump |
+| Mouse |    Aim |
+| E|    Shoot|
+| F|    Shield (if tank)|
+| F1|    Save Game (except in cheat mode)|
+| F2|    Exit to Menu|
+| Double-click|    Skip Cutscene|
 
 ### Classes
-Before a match, players will choose a class to play as. Each class has a different weapon progression. They can pick between three classes: Gunner, Support, and Tank. Each class is identical in every way except weapons and cosmetics.
+Before a match, players will choose a class to play as. Each class has a different weapon progression. They can pick between three classes: Gunner, Support, and Tank. Each class is identical in every way except weapons and cosmetics. Tank also has ability to shield.
 
 ### Gear
-At the beginning of the game, players will only have their classes' starting weapon and no armor. Armor, weapon upgrades, and ammo is scattered across the map. Walking on top of one of these will automatically pick them up. Armor will only be picked up if the player isn't wearing armor. Weapon upgrades will automatically be applied to the player's weapon. If the player already has their classes' maximum weapon, they will not pick up weapon upgrades.
+At the beginning of the game, players will only have their classes' starting weapon and no armor. Armor and weapon upgrades are scattered across the map. Walking on top of one of these will automatically pick them up. Armor will only be picked up if the player isn't wearing armor. Weapon upgrades will automatically be applied to the player's weapon if possible.
 
 ### Weapon Progression
 * Gunner
@@ -30,62 +41,58 @@ At the beginning of the game, players will only have their classes' starting wea
 * Tank
   1. Knife
   2. Pistol
-  3. Pistol & Shield
+  3. Advanced Pistol
 
 ### Combat
-Players will aim with the mouse and left-click to shoot. When a bullet connects with a player, the player will take damage. The amount of damage is dependent on the weapon. If the player is wearing armor, the armor will negate all damage from a single bullet, then is destroyed. If the player has a shield, they can raise it with right-click. The shield will block all damage when raised, but slows the player's movements and prevents the player from shooting.
+Players will aim with the mouse and press E to shoot. When a bullet connects with a player, the player will take damage. The amount of damage is dependent on the weapon. If the player is wearing armor, the armor will negate all damage from a single bullet, then is destroyed. If the player has a shield, they can raise it by pressing F. The shield will block all damage when raised, but prevents the player from shooting.
 
 ## Items
 ### Weapons
-**Knife:** Melee-only weapon. It does 2 hearts of damage. It has a cooldown on how fast the player can swing it.  
-**Assault Rifle:** Medium range weapon. Each bullet does half a heart of damage.  
-**Advanced Assault Rifle:** Long range weapon. Each bullet does a heart of damage.  
-**Shotgun:** Short range weapon. Fires a spread of multiple bullets each shot. Each bullet does half a heart of damage.  
-**Advanced Shotgun:** Medium range weapon. Fires more bullets per shot than the shotgun. Each bullet does half a heart of damage.  
-**Pistol:** Medium range weapon. Each bullet does a heart of damage.  
-**Shield:** Blocks all damage when raised. Player cannot shoot while raising their shield. Player will move slower when raising their shield.  
+**Knife:** Melee-only weapon. It does high damage. It has a high cooldown.  
+**Assault Rifle:** Medium range weapon. Each bullet does slight damage with medium cooldown.  
+**Advanced Assault Rifle:** Long range weapon. Each bullet does slight damage with fast cooldown.  
+**Shotgun:** Short range weapon. Fires a spread of multiple bullets each shot. Each bullet does slight damage with longer cooldown.  
+**Advanced Shotgun:** Medium range weapon. Bullet spread is decreased from shotgun. Each bullet does small damage with medium cooldown.  
+**Pistol:** Medium range weapon that fires two shots at a time. Each bullet does small damage. Medium accuracy and medium cooldown.  
+**Advanced Pistol:** Medium range weapon. Accuracy is higher than pistol and cooldown is shorter. 
 
 ### Armor
 There will only be one type of armor in the game. It will automatically be picked up by the player. It absorbs all damage from a single bullet/attack, then is destroyed.
 
 ## Difficulty Levels
-The difficulty level will affect multiple parts of the game. A higher difficulty level will mean:
-* Enemies will have more health
-* Enemies will be more accurate
-* Less gear will spawn
+There are two difficulty levels: normal and hardcore. Hardcore has a shorter game length, more enemies, higher scores, and fewer pickups.
 
 ## Cheat Mode
-Cheat mode will make the player invincible as well as increasing the amount of gear spawned.
+Cheat mode (a.k.a Schaub Mode): play as a boss character with multiple easter eggs.
 
 ## Losing
-The player will lose when they run out of health. The game will display their score and position on the highscore board. Once the player is finished on this screen, they will click a button to exit to the main menu.
+The player will lose when they run out of health or the timer runs out.
 
 ## Scoring
 **Enemy eliminated by player:** 100 points  
 **Weapon upgraded:** 20 points  
 **Armor equipped:** 10 points  
+**Hardcore multiplier** 1.5x  
 
 ## AI Players
-Computer controlled players will spawn randomly across the map. Their class will randomly be selected. They will collect upgrades and armor like the player. They will randomly roam the map looking for gear until they a player. Then they will begin chasing the player, shooting at them. Their accuracy is dependent on the difficulty level.
-
-The following more advanced AI may be implemented: If the player breaks line-of-sight with the enemy, they will go to the last place they saw the player and then continue to roam randomly until they find the player again.
+Computer controlled players will spawn randomly across the map. Their class will randomly be selected. They will collect upgrades and armor like the player. They will randomly roam the map looking for gear. They will shoot nearby players and other AI. Their accuracy is dependent on the difficulty level.
 
 # Art Style
 This game is a 2D platformer. This means the world will be viewed from the side, not top-down. The map will be using artwork from [Kenney's Platformer Pack Redux](https://www.kenney.nl/assets/platformer-pack-redux). The players will be from [Craftpix's Special Forces Characters Pack](https://craftpix.net/product/2d-game-special-forces-character-sprites-sheets/).
 
 # Music & Sounds
-Undecided.
+Various creative commons and other effects.
 
 # Technical Description
 Initially the game will be Windows-only. It will use the UrhoSharp engine. Android support may be added in the future.
 
 # Marketing & Funding
-As this game is a final project, it will not be marketed. All funding will be out-of-pocket and kept to a minimum.
+No marketing. Total costs: $4.50
 
 ## Demographics
 **Age:** 12+  
-**Gender:** Everyone  
-**Difficulty:** Casual to intermediate players  
+**Gender:** Everyone (including non-binary)
+**Difficulty:** Casual to intermediate players
 
 ## Platforms & Monetization
 The game will initially only be on Windows. Possible Android support in the future. The game will not be monetized.
@@ -93,7 +100,9 @@ The game will initially only be on Windows. Possible Android support in the futu
 ## Localization
 English only. The only text in the game will be in the menus, so non-English speakers may be able to play without too much difficulty.
 
-# Other Ideas
+# Future Ideas
 * Change art style to something similar to [Nuclear Throne](https://img.itch.zone/aW1hZ2UvNDc0NzYvMjA2MzY1LnBuZw==/original/lW%2FZxI.png).
 * Networked multiplayer
-* Line-of-sight-based shadows
+* Buildable boxes
+* Multiple leves
+* Balance classes
