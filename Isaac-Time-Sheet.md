@@ -7,7 +7,7 @@
 
 <hr> 
 
-**Monday 11/5:**  
+**Monday 11/5:**    
 
 1.5hr serialize stubs and testing
 
