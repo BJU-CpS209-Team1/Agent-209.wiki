@@ -28,8 +28,8 @@ Royale_Platformer.Model.PickupWeaponUpgrade,3.5,1.5,0;Royale_Platformer.Model.Pi
 
 ## Links
 
-[Game class with Load/Save](https://github.com/BJU-CpS209-Team1/Royale-Platformer/blob/master/Model/Game.cs)
+[Game class with Load/Save](https://github.com/BJU-CpS209-Team1/Royale-Platformer/blob/master/Battle-Platformer-Xamarin/Battle-Platformer-Xamarin/Model/GameApp.cs)
 
 Unit tests are not up-to-date with the latest serialize approach.  
 
-[Unit Tests](https://github.com/BJU-CpS209-Team1/Royale-Platformer/tree/master/Model/SerializeTests)
+[Unit Tests](https://github.com/BJU-CpS209-Team1/Royale-Platformer/tree/master/Battle-Platformer-Tests/SerializeTests)
