@@ -1,4 +1,4 @@
-**Total:** 42h
+**Total:** 47h
 
 * 11/2/18, 20m - Started writing game specification
 * 11/2/18, 30m - Discussed game mechanics with team
@@ -33,3 +33,5 @@
 * 11/30/18, 1h - In-class work
 * 11/30/18, 1h - Added AI shooting & made difficulty affect pickup spawn rate
 * 11/30/18, 1h - Added AI shielding & made difficulty affect enemy spawn rate
+* 12/4/18, 4h - Bug fixes & comments
+* 12/5/18, 1h - Comments
