@@ -1,4 +1,4 @@
-**Total:** 55hr
+**Total:** 58hr
 
 <hr>
 
@@ -106,12 +106,12 @@
 0.5 Fix merge changes
 
 **Friday 11/30**
-0.25hr bug testing
+0.5hr bug testing
 2.25hr Bug updates, shield, other updates
 
 <hr>
 
-**Release Candidate Finished:** 12.5hr
+**Release Candidate Finished:** 12.75hr
 
 <hr>
 
@@ -124,8 +124,11 @@
 .75hr update documentation
 2hr Bug fixing and commenting
 
+**Wednesday 12/5**  
+2.5hr slight fixes, xaml commenting, video
+
 <hr>
 
-**Release In Progress:** 10.5hr
+**Release Completed:** 13hr
 
 <hr>
